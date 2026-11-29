@@ -4,7 +4,7 @@
     Assistant Professor, Department of Molecular Genetics, University of Toronto
   photo: /assets/img/team/selin-jessa.jpg
   bio: >-
-    Selin joins the LTRI on September 1st, 2026, after a postdoc at Stanford University in the
+    Selin joined the LTRI in September 2026, after a postdoc at Stanford University in the
     labs of [Will Greenleaf](https://greenleaf.stanford.edu/) and [Anshul Kundaje](https://kundajelab.github.io/).
     Supported by a CIHR Banting Fellowship and a Wu Tsai Neurosciences Interdisciplinary
     Postdoctoral Fellowship, she worked on using interpretable deep learning
@@ -22,6 +22,20 @@
   orcid: 0000-0003-4192-6523
   bluesky: selinjessa.com
   linkedin: selinjessa
+
+- name: Elia Afanasiev, MSc
+  role: Bioinformatics Specialist
+  photo: /assets/img/team/elia-afanasiev.png
+  bio: >-
+    Elis a staff member in the Jessa lab. Before this, he got his Master of Science
+    degree at the Stratton lab at McGill University in Montreal, then joined the Goeva
+    lab at the Donnelly Center at UofT working on methods development for high-dimensional
+    data analysis. In his work, Elia is driven by a deep passion for Open Science and
+    accessibility in software engineering more broadly. When he has the free time,
+    Elia likes to read books, watch movies, and learn more about programming language
+    design and implementation.
+  scholar: e98-EV4AAAAJ
+  github: namemcguffin
 
 - name: Shirley Hu
   role: Administrative Assistant
