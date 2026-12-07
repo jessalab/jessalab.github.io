@@ -15,7 +15,8 @@ permalink: /join/
     Our group is part of the Molecular Genetics department at UofT, which has a central
     admission committee and a rotation system. Graduate students interested in joining the
     lab must first be accepted in Molecular Genetics. Admitted first-year students should email Selin
-    to discuss rotation opportunities. <b>We do not have further capacity to sponsor applicants for Fall 2027 admission.</b>
+    to discuss rotation opportunities. <b>International students: please see the MoGen website
+    for specific guidelines and deadlines; the deadline for Fall 2027 applications has passed.</b>
   </p>
 
   <h3>Summer students for 2027</h3>
